@@ -1,0 +1,6 @@
+# local ignores - greco-matteo4
+.idea/
+.cache/
+dist/
+bin/
+*.test
